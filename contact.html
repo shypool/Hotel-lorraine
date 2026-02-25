@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - La Lorraine Hôtel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>La Lorraine</h1>
+                <span>Hôtel</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="chambres.html">Chambres</a></li>
+                <li><a href="restaurant.html">Restaurant</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="header-content">
+            <h1>Contactez-nous</h1>
+            <p>Nous sommes à votre écoute</p>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Envoyez-nous un message</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="reservation">Réservation de chambre</option>
+                                <option value="restaurant">Réservation restaurant</option>
+                                <option value="evenement">Événement / Conférence</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-container">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Adresse</h3>
+                            <p>36, rue Clerveaux</p>
+                            <p>Pétion-Ville, Haïti</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Téléphone</h3>
+                            <p>2816-8300</p>
+                            <p>2826-8301</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>contact@lorrainehotel.ht</p>
+                            <p>reservation@lorrainehotel.ht</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Horaires</h3>
+                            <p>Réception: 24h/24</p>
+                            <p>Restaurant: 6h30 - 22h00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Notre Localisation</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-72.2850%2C18.5125%2C-72.2850%2C18.5125&amp;layer=mapnik&amp;marker=18.5125%2C-72.2850"
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-crossgrade"
+                    title="La Lorraine Hôtel - Localisation">
+                </iframe>
+                <div class="map-info">
+                    <a href="https://www.openstreetmap.org/?mlat=18.5125&amp;mlon=-72.2850#map=16/18.5125/-72.2850" target="_blank" class="btn btn-secondary">
+                        <i class="fas fa-external-link-alt"></i> Ouvrir dans Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Summary -->
+    <section class="services-summary">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Services de Réservation</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="services-grid">
+                <div class="summary-card">
+                    <i class="fas fa-bed"></i>
+                    <h3>Chambres</h3>
+                    <p>Réservez votre séjour dans l'une de nos chambres conforttables</p>
+                    <a href="chambres.html" class="link">Voir les chambres</a>
+                </div>
+                <div class="summary-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Restaurant</h3>
+                    <p>Réservez une table pour un dîner inoubliable</p>
+                    <a href="restaurant.html" class="link">Voir le menu</a>
+                </div>
+                <div class="summary-card">
+                    <i class="fas fa-swimming-pool"></i>
+                    <h3>Piscine</h3>
+                    <p>Profitez de notre piscine extérieure</p>
+                    <a href="#" class="link">En savoir plus</a>
+                </div>
+                <div class="summary-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Événements</h3>
+                    <p>Organisez vos conférences et événements professionnels</p>
+                    <a href="#" class="link">En savoir plus</a>
+                </div>
+                <div class="summary-card">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Location Bureau</h3>
+                    <p>Des espaces de travail équipés pour vos professionnels</p>
+                    <a href="#" class="link">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>La Lorraine Hôtel</h3>
+                    <p>Votre destination de choix à Pétion-Ville, Haïti</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="chambres.html">Chambres</a></li>
+                        <li><a href="restaurant.html">Restaurant</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 2816-8300 / 2826-8301</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 36, rue Clerveaux</li>
+                        <li><i class="fas fa-city"></i> Pétion-Ville, Haïti</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 La Lorraine Hôtel. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
